@@ -45,3 +45,12 @@ https://issues.chromium.org/issues/457794553
 CVE-2025-49596
 https://www.docker.com/blog/mpc-horror-stories-cve-2025-49596-local-host-breach/
 
+## Additional Reading
+fetch() support update 
+https://github.com/notnotnotveg/bsides-phl-2025-pna/blob/main/micro_blogs/01_fetch-targetAddressSpace.md
+
+Pause for Permission Prompt in Chromium
+https://github.com/notnotnotveg/bsides-phl-2025-pna/blob/main/micro_blogs/02_pause-for-permission.md
+
+IPv6 Support
+https://github.com/notnotnotveg/bsides-phl-2025-pna/blob/main/micro_blogs/03_ipv6.md
